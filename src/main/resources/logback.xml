@@ -1,0 +1,20 @@
+<configuration>
+
+    <!-- Write logs into a file called app.log -->
+    <appender name="FILE" class="ch.qos.logback.core.FileAppender">
+        <file>app.log</file>
+        <append>true</append>
+        <encoder>
+            <pattern>%date [%level] %logger{20} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Log INFO and above (INFO, WARN, ERROR) -->
+    <root level="INFO">
+        <appender-ref ref="FILE"/>
+    </root>
+
+</configuration>
+
+
+
